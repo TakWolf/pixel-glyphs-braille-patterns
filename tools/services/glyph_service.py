@@ -1,5 +1,5 @@
 from loguru import logger
-from pixel_font_knife.bitmap.mono_bitmap import MonoBitmap
+from pixel_font_knife.bitmap.mono import MonoBitmap
 
 from tools.config import paths
 
